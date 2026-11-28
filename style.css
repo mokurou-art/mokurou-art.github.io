@@ -612,3 +612,25 @@ footer .credits {
   color: var(--amber);
   opacity: 1;
 }
+
+/* ===== TRPG WORKS LINE (gallery section) ===== */
+.trpg-line {
+  text-align: center;
+  margin-top: 2.4rem;
+}
+
+.trpg-line a {
+  display: inline-block;
+  color: var(--amber);
+  text-decoration: none;
+  font-size: 0.88rem;
+  letter-spacing: 0.14em;
+  border: 1px solid rgba(200, 148, 58, 0.45);
+  padding: 12px 30px;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.trpg-line a:hover {
+  background: rgba(200, 148, 58, 0.1);
+  border-color: var(--amber);
+}
