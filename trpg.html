@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRPGの作品 — お絵描き屋 黙朗</title>
+  <meta name="description" content="お絵描き屋 黙朗がTRPGのために描いた絵。自作シナリオ『消印奇譚』や、TRPG配信のサムネイルなど。">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    /* ===== trpg page only（お品書きのページと同じ作り） ===== */
+    body.cm { background: var(--bg); }
+    .cm-wrap { max-width: 900px; margin: 0 auto; padding: 0 24px 80px; }
+    .cm-head { padding: 80px 0 48px; text-align: center; border-bottom: 1px solid rgba(200,148,58,.18); }
+    .cm-head .en { font-family: var(--font-en); font-size: .95rem; letter-spacing: .22em; color: var(--amber-dim); }
+    .cm-head h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); font-weight: 400; color: var(--white); margin: 10px 0 14px; letter-spacing: .1em; }
+    .cm-sec { padding: 56px 0 8px; }
+    .cm-sec > .label { font-family: var(--font-en); font-size: .8rem; letter-spacing: .3em; color: var(--amber-dim); text-align: center; margin-bottom: 6px; }
+    .cm-sec > h2 { font-size: 1.15rem; font-weight: 400; color: var(--white); text-align: center; letter-spacing: .14em; margin-bottom: 32px; }
+    .works { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .work figure { margin: 0; }
+    .work .frame { background: #12121a; border: 1px solid rgba(200,148,58,.14); overflow: hidden; }
+    .work .img-protect img { width: 100%; height: auto; display: block; user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; pointer-events: none; }
+    .work figcaption { font-size: .82rem; color: var(--text-muted); margin-top: 10px; line-height: 1.7; }
+    .work figcaption b { color: var(--text); font-weight: 400; }
+    .cm-foot { text-align: center; padding: 56px 0 0; border-top: 1px solid rgba(200,148,58,.14); margin-top: 56px; }
+    .cm-foot a { color: var(--text-muted); font-size: .85rem; text-decoration: none; letter-spacing: .1em; }
+    .cm-foot a:hover { color: var(--amber); }
+    .cm-foot p { font-size: .78rem; color: var(--text-muted); margin-top: 18px; }
+  </style>
+</head>
+<body class="cm">
+
+  <div class="cm-wrap">
+
+    <header class="cm-head">
+      <p class="en">TRPG WORKS</p>
+      <h1>TRPGの作品</h1>
+    </header>
+
+    <section class="cm-sec">
+      <div class="works">
+        <div class="work">
+          <figure>
+            <div class="frame"><div class="img-protect"><img src="images/trpg/trpg_02.jpg" alt="消印奇譚 第一通 初卓配信のサムネイル" loading="lazy" draggable="false"><div class="img-overlay"></div></div></div>
+            <figcaption><b>消印奇譚 ―地の封― 第一通</b><br>初卓配信のサムネイル</figcaption>
+          </figure>
+        </div>
+        <div class="work">
+          <figure>
+            <div class="frame"><div class="img-protect"><img src="images/trpg/trpg_03.jpg" alt="消印奇譚 第二通 初卓配信のサムネイル" loading="lazy" draggable="false"><div class="img-overlay"></div></div></div>
+            <figcaption><b>消印奇譚 ―地の封― 第二通</b><br>初卓配信のサムネイル</figcaption>
+          </figure>
+        </div>
+        <div class="work">
+          <figure>
+            <div class="frame"><div class="img-protect"><img src="images/trpg/trpg_04.jpg" alt="消印奇譚 第三通 初卓配信のサムネイル" loading="lazy" draggable="false"><div class="img-overlay"></div></div></div>
+            <figcaption><b>消印奇譚 ―地の封― 第三通</b><br>初卓配信のサムネイル</figcaption>
+          </figure>
+        </div>
+        <div class="work">
+          <figure>
+            <div class="frame"><div class="img-protect"><img src="images/trpg/trpg_05.jpg" alt="『夢は罪を知らず』完結の絵" loading="lazy" draggable="false"><div class="img-overlay"></div></div></div>
+            <figcaption><b>夢は罪を知らず</b><br>完結の絵</figcaption>
+          </figure>
+        </div>
+        <div class="work">
+          <figure>
+            <div class="frame"><div class="img-protect"><img src="images/trpg/trpg_06.jpg" alt="『ディープブルーにキラめいて』完結のサムネイル" loading="lazy" draggable="false"><div class="img-overlay"></div></div></div>
+            <figcaption><b>ディープブルーにキラめいて</b><br>完結のサムネイル</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <footer class="cm-foot">
+      <a href="main.html">← 黙朗のサイトへ戻る</a>
+      <p>© 黙朗 — 世に阿ねず、筆を運ぶ。</p>
+    </footer>
+
+  </div>
+
+  <script>
+    document.addEventListener("contextmenu", function (e) {
+      if (e.target.closest(".img-protect")) { e.preventDefault(); }
+    });
+    document.addEventListener("dragstart", function (e) {
+      if (e.target.closest(".img-protect")) { e.preventDefault(); }
+    });
+  </script>
+
+</body>
+</html>
