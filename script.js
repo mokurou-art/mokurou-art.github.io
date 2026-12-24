@@ -52,6 +52,7 @@ var i18nEN = {
   'links-label': '— Find —',
   'links-commission': 'For those considering a commission →',
   'gallery-trpg': 'TRPG works →',
+  'gallery-okurimono': 'A small game to tap through (Japanese) →',
 
   // Footer
   'footer-copy': '© Mokurou — Unbowed by the world, the brush moves on.',
