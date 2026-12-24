@@ -1,0 +1,45 @@
+
+.room.ak { background:#0b0908 !important; isolation:isolate; }
+.akari { position:absolute; left:0; top:0; width:100%; aspect-ratio:16/9; overflow:hidden; z-index:0; pointer-events:none; background:var(--ji, #0b0908); transition:opacity .8s; }
+.akari .hi { position:absolute; width:var(--r); aspect-ratio:1; left:var(--x); top:var(--y); transform:translate(-50%,-50%); border-radius:50%; mix-blend-mode:screen;
+  background:var(--g); animation:yure var(--t,3.7s) ease-in-out infinite; }
+.akari .hi.tomaru { animation:none; }
+.akari .so { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.akari .e { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+
+@keyframes yure { 0%{opacity:.92;transform:translate(-50%,-50%) scale(1)} 17%{opacity:1;transform:translate(-50.3%,-50.4%) scale(1.015)} 31%{opacity:.86;transform:translate(-49.8%,-50%) scale(.99)} 52%{opacity:.97;transform:translate(-50.2%,-50.5%) scale(1.01)} 68%{opacity:.83;transform:translate(-50%,-49.8%) scale(.985)} 84%{opacity:1;transform:translate(-49.9%,-50.3%) scale(1.012)} 100%{opacity:.92;transform:translate(-50%,-50%) scale(1)} }
+@media (prefers-reduced-motion:reduce) { .akari .hi { animation:none; } }
+@media (orientation:portrait) { .room.ak { background:transparent !important; } .room.ak::before { background:none !important; } }
+@media (orientation:landscape) and (max-height:500px) { .akari { height:100%; aspect-ratio:auto; } }
+
+
+.room.daimen .akari .alan, .room.daimen .akari .yule { position:absolute; height:auto; }
+.room.daimen .akari .yule { width:29%; left:45%; top:8%; filter:brightness(.34) saturate(.6); }
+.room.daimen .akari .alan { width:28%; left:24%; top:-2%; filter:brightness(.8) sepia(.25); }
+.room.daimen .dai { position:absolute; right:6%; top:8%; z-index:2; color:#f6ead2; font-size:clamp(20px,3.5vw,46px); letter-spacing:.3em; writing-mode:vertical-rl; text-shadow:0 0 18px rgba(0,0,0,.9); font-weight:500; }
+.room.daimen .btn.go::after { content:""; } .room.daimen .btn.go { justify-content:center; padding:8px 26px; letter-spacing:.2em; background:rgba(40,30,20,.72); border:1px solid rgba(246,200,130,.55); }
+.room.daimen .acts { top:auto !important; bottom:6%; right:6%; width:auto !important; background:none !important; overflow:visible; }
+.room.daimen .akari .kage { position:absolute; inset:0; background:linear-gradient(180deg, transparent 45%, rgba(10,8,7,1) 94%); }
+@media (orientation:portrait) { .room.daimen .dai { right:5%; top:10px; font-size:22px; letter-spacing:.2em; } .room.daimen .acts { position:static; margin:14px 10px 0; } }
+
+.dai-chu .top { visibility:hidden; }
+
+@media (orientation:portrait) {
+  .room.daimen::before { aspect-ratio:3/4 !important; } .room.daimen .akari { aspect-ratio:3/4; }
+  .room.daimen .akari .yule { width:66%; left:34%; top:7%; } .room.daimen .akari .alan { width:62%; left:0; top:12%; }
+  .room.daimen .dai { font-size:25px; top:22px; }
+}
+
+@media (orientation:portrait) { .room.daimen { width:min(100%, 56vh); margin:0 auto; } }
+
+.room.ichimai .akari .hi { opacity:.12; animation:none; } .room.ichimai .akari .so { opacity:.4 !important; }
+.room.daimen.ichimai { position:relative; }
+.room.daimen.ichimai .dai { --s:1vw; position:absolute; right:auto; bottom:auto; writing-mode:horizontal-tb; padding:0; line-height:0; }
+.room.ichimai .dai img { width:calc(var(--s)*38); height:auto; filter:drop-shadow(0 0 4px #000) drop-shadow(0 0 14px rgba(0,0,0,.9)); }
+
+@media (orientation:landscape) {
+  .room.ichimai .akari .e { left:auto; right:0; width:56%; object-position:50% 8%; -webkit-mask-image:linear-gradient(90deg, transparent 0, #000 26%); mask-image:linear-gradient(90deg, transparent 0, #000 26%); }
+  .room.ichimai.ato .akari .e { right:4%; width:60%; object-position:50% 0; -webkit-mask-image:linear-gradient(90deg, transparent 0, #000 22%, #000 90%, transparent 100%); mask-image:linear-gradient(90deg, transparent 0, #000 22%, #000 90%, transparent 100%); }
+  .room.daimen.ichimai .dai { --s:.78vw; left:10%; top:17%; } .room.ichimai .acts { right:auto !important; left:10% !important; }
+}
+@media (orientation:portrait) { .room.ichimai .akari .e { object-position:50% 0; } .room.daimen.ichimai .dai { --s:min(1.42vw,.795vh); left:7%; top:calc(var(--s)*4.5); } }

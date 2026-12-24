@@ -1,0 +1,88 @@
+:root { --bg:#14181f; --panel:#1d232c; --line:#2e3744; --ink:#e9e4d8; --dim:#9aa3ae; --warm:#e8b86a; --red:#c9675a; --snow:#dfe8f0; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif; font-size:16px; line-height:1.8; }
+.wrap { max-width:760px; margin:0 auto; padding:16px; }
+
+.top { display:flex; justify-content:space-between; align-items:baseline; gap:4px 8px; flex-wrap:wrap; position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 0 6px; }
+.title { font-size:18px; margin:0; letter-spacing:.15em; color:var(--warm); font-weight:bold; }
+.clock { font-size:14px; color:var(--dim); }
+.clock b { color:var(--snow); }
+.clock.low b { color:var(--red); }
+.bar { flex:1 1 100%; height:6px; background:#232a34; border-radius:3px; overflow:hidden; }
+.barfill { height:100%; width:100%; background:var(--snow); transition:width .4s, background .4s; }
+.barfill.mid { background:var(--warm); }
+.barfill.low { background:var(--red); }
+
+.room { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; margin-top:12px; background-size:cover; background-position:center; }
+.room.e { min-height:260px; }
+.heya { margin:0 0 6px; font-size:16px; color:var(--snow); letter-spacing:.1em; font-weight:bold; }
+.desc { white-space:pre-wrap; }
+.kari { color:var(--dim); font-size:12px; }
+.acts { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.acts.center { justify-content:center; }
+
+.btn { font-size:16px; min-height:48px; background:#2a323d; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px 14px; cursor:pointer; touch-action:manipulation; text-align:left; display:flex; align-items:center; user-select:none; -webkit-user-select:none; }
+.btn:hover { border-color:var(--warm); }
+.btn:active { border-color:var(--warm); background:#333c49; }
+
+.btn:focus { outline:none; }
+.btn:focus-visible { outline:2px solid var(--warm); outline-offset:2px; }
+.btn.go { background:#252b22; }
+.btn.hot { border-color:var(--warm); color:var(--warm); }
+.btn.dis { opacity:.4; cursor:default; }
+.btn.small { min-height:44px; font-size:13px; color:var(--dim); background:transparent; }
+
+.log { margin-top:12px; background:#11151b; border:1px solid var(--line); border-radius:8px; padding:12px 14px; min-height:90px; white-space:pre-wrap; }
+.log > .step + .step { margin-top:10px; padding-top:10px; border-top:1px dashed var(--line); opacity:.6; }
+.log .step > div + div { margin-top:8px; }
+.log .mem { color:var(--warm); }
+.log .lack { color:var(--dim); font-style:italic; }
+
+.side { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+.box { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:14px; }
+.boxh { margin:0 0 6px; font-size:13px; color:var(--dim); letter-spacing:.1em; }
+.list .li { padding-left:14px; position:relative; }
+.list .li::before { content:"・"; position:absolute; left:0; color:var(--dim); }
+.foot { margin-top:16px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font-size:12px; color:var(--dim); }
+.footr { display:flex; gap:8px; }
+.end { text-align:center; padding:28px 16px; }
+.end .lead { text-align:left; margin-bottom:22px; padding-bottom:16px; border-bottom:1px dashed var(--line); }
+.end .desc { text-align:left; margin-top:12px; }
+.end .endt { color:var(--warm); font-size:20px; margin-top:4px; }
+.end .seen { margin-top:16px; }
+.debug { margin-top:16px; font-size:11px; color:var(--dim); }
+
+.ask { display:none; margin-top:12px; background:#2a2320; border:1px solid var(--warm); border-radius:8px; padding:14px 16px; }
+.ask.open { display:block; }
+.askq { color:var(--snow); }
+
+@media (max-width:560px) { .side { grid-template-columns:1fr; } .wrap { padding:0 12px 24px; } .room { padding:14px 12px; } .acts { gap:10px; } .acts .btn { flex:1 1 100%; } }
+
+.paper { white-space:normal; position:relative; max-width:440px; margin:14px auto 18px; }
+.paper .fusen { position:absolute; top:-10px; width:46px; height:58px; box-shadow:0 2px 3px rgba(0,0,0,.25); font-family:"Klee One",cursive; font-size:15px; display:flex; align-items:center; justify-content:center; color:#2b2b2b; }
+.paper.book { background:#fbf8f1; color:#2a2622; padding:24px 22px 30px; border-radius:2px 6px 6px 2px; box-shadow: inset 14px 0 18px -14px rgba(0,0,0,.35), 0 6px 18px rgba(0,0,0,.45); font-family:"Noto Sans JP","Yu Gothic",sans-serif; line-height:1.7; }
+.paper.book .shomei { font-family:"Zen Old Mincho","Yu Mincho",serif; font-size:11px; letter-spacing:.2em; color:#9a8b78; border-bottom:1px solid #e3dccf; padding-bottom:6px; margin-bottom:12px; padding-right:56px; }
+.paper.book h4 { font-family:"Zen Old Mincho","Yu Mincho",serif; font-size:20px; margin:0 0 12px; letter-spacing:.08em; }
+.paper.book .zairyo { background:#f3eee3; border-radius:4px; padding:10px 14px; margin-bottom:12px; }
+.paper.book .midashi { display:block; font-size:12px; color:#a0522d; letter-spacing:.2em; margin-bottom:4px; font-weight:bold; }
+.paper.book ul { list-style:none; margin:0; padding:0; font-size:13px; }
+.paper.book li { display:flex; justify-content:space-between; gap:8px; border-bottom:1px dotted #cfc5b4; padding:2px 0; }
+.paper.book ol { list-style:none; margin:0; padding:0; font-size:13px; }
+.paper.book ol li { display:block; border:0; padding:1px 0; }
+.paper.book .hitokoto { margin-top:10px; font-size:12px; color:#6b6157; border-left:3px solid #e2b58c; padding-left:8px; }
+.paper .fusen.aka { right:36px; background:#d9534f; }
+.paper .fusen.ki { right:28px; background:#f4d35e; font-size:12px; }
+.paper.yohishi { color:#3a2a1c; padding:28px 26px 30px; font-family:"Klee One","Yu Mincho",cursive; font-size:15px; line-height:1.85; clip-path: polygon(1% 2%, 12% 0, 30% 1.5%, 55% 0, 78% 2%, 99% 0, 100% 30%, 98.5% 62%, 100% 97%, 80% 100%, 52% 98.5%, 25% 100%, 2% 98%, 0 70%, 1.5% 38%); }
+.paper.yohishi.furui { background: radial-gradient(ellipse at 30% 20%, #f3e3b4 0%, #e9d39a 55%, #d8bd7c 100%); }
+.paper.yohishi.atarashi { background: radial-gradient(ellipse at 30% 20%, #fbf3dc 0%, #f3e6c2 60%, #e8d6a8 100%); }
+.paper.yohishi .zai { margin-bottom:8px; padding-right:52px; }
+.paper.yohishi p { margin:0 0 2px; }
+.paper.yohishi .kakko { color:#6d5338; font-size:13px; margin-top:6px; }
+.paper .fusen.ao { right:18px; top:16px; background:#7fb2e5; transform:rotate(4deg); width:52px; height:42px; font-size:18px; }
+.paper .nazo { text-decoration:underline wavy #4f86c6; text-decoration-thickness:1.5px; text-underline-offset:5px; }
+.paper .fusen.ao.koko { position:absolute; top:auto; right:6px; width:44px; height:34px; font-size:16px; margin-top:-46px; transform:rotate(3deg); }
+.paper.kirehashi { background:#efe9dc; color:#3b3b3b; padding:34px 26px 40px; font-family:"Zen Kurenaido","Yu Gothic",sans-serif; font-size:17px; min-height:170px; transform:rotate(-2deg);
+  background-image: repeating-radial-gradient(circle at 50% 50%, rgba(90,80,70,.07) 0 2px, transparent 2px 14px), repeating-linear-gradient(60deg, rgba(90,80,70,.06) 0 1px, transparent 1px 22px), repeating-linear-gradient(-60deg, rgba(90,80,70,.06) 0 1px, transparent 1px 22px);
+  clip-path: polygon(0 3%, 100% 0, 98% 40%, 100% 100%, 60% 97%, 35% 100%, 0 96%); }
+.paper.kirehashi .yajirushi { text-align:center; margin-top:34px; letter-spacing:.08em; }

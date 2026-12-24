@@ -1,0 +1,31 @@
+@import url("style.css");
+:root { --bg:#b8ad9f; --panel:#f8f5ef; --line:#d9d1c4; --ink:#43392f; --dim:#857a6c; --warm:#7a6a58; --red:#a4483e; --snow:#ffffff; }
+body { background:var(--bg); font-family:"Klee One","Zen Maru Gothic","Yu Gothic",sans-serif; font-weight:400; letter-spacing:.03em; }
+.top { background:var(--bg); padding:14px 0 10px; }
+.title { color:#ffffff; font-weight:600; letter-spacing:.2em; font-size:18px; }
+.clock { color:#f3eee6; }
+.clock b { color:#ffffff; }
+.clock.low b { color:#ffffff; }
+.bar { height:3px; background:rgba(255,255,255,.35); border-radius:2px; }
+.barfill { background:#ffffff; }
+.barfill.mid { background:#efe3c9; }
+.barfill.low { background:var(--red); }
+.room { background:var(--panel); border:none; border-radius:12px; padding:26px 22px 20px; color:var(--ink); }
+.heya { color:var(--warm); font-weight:600; letter-spacing:.25em; font-size:14px; margin-bottom:14px; }
+.desc { font-size:17px; line-height:2.05; }
+.acts { gap:8px; margin-top:22px; }
+.btn { background:#8c7f70; border:none; border-radius:8px; min-height:46px; padding:8px 16px; color:#ffffff; font-weight:600; }
+.btn:hover, .btn:active { background:#7a6d5f; border:none; }
+.btn.go { background:#9d9183; }
+.btn.hot { background:#6f6253; color:#ffffff; }
+.btn.small { background:transparent; color:#f3eee6; font-weight:400; }
+.btn:focus-visible { outline:2px solid #ffffff; }
+.log { background:rgba(248,245,239,.55); border:none; border-radius:12px; padding:14px 18px; color:#4a4036; }
+.log > .step + .step { border-top:1px dashed #cfc5b6; }
+.log .mem { color:var(--warm); }
+.box { background:rgba(248,245,239,.55); border:none; border-radius:10px; color:#4a4036; }
+.boxh { color:#7a6a58; }
+.foot { color:#f3eee6; }
+.end .endt { color:var(--warm); }
+
+.room:not(.e) { background-color:var(--panel) !important; }
