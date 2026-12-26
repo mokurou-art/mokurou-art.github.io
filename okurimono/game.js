@@ -10,7 +10,7 @@ var D = OKURI;
 var S, LOG = [], PENDING = [];
 var SAVE_KEY = "okurimono_v03_save", ENDS_KEY = "okurimono_v03_ends";
 var MAX_TURN = 36;    
-var DEBUG = /[?&]debug=1/.test(String((typeof location !== "undefined" && location.search) || ""));
+var DEBUG = false;
 var UI = {};           
 var UIBTN = [];        
 var ASKBTN = [];       
